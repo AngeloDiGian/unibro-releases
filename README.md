@@ -1,5 +1,23 @@
 # UniBro — release
 
-Qui ci sono solo gli APK Android di UniBro e il file `latest.json` che l'app legge per aggiornarsi. Il codice non è pubblico.
+Qui ci sono solo i file per installare UniBro e quelli che l'app legge per aggiornarsi. Il codice non è pubblico.
 
-Installazione: scarica l'APK dall'ultima release e aprilo sul telefono. Gli aggiornamenti successivi si fanno dall'app: Altro → Aggiornamenti.
+- **Android**: scarica l'APK dall'ultima release e aprilo sul telefono. Gli aggiornamenti successivi si fanno dall'app: Altro → Aggiornamenti.
+- **Windows**: scarica `UniBro-<versione>-setup.exe` dalla release [desktop](../../releases/tag/desktop) e avvialo. Gli aggiornamenti si fanno dall'app: Altro → App desktop.
+
+## Com'è (versione 0.7)
+
+Le immagini usano dati inventati.
+
+<p>
+  <img src="immagini/telefono-oggi.png" width="19%" alt="Oggi: lezione in corso, media, CFU e prossimo esame">
+  <img src="immagini/telefono-piano.png" width="19%" alt="Piano: corona d'alloro con gli esami sostenuti e lista esami">
+  <img src="immagini/telefono-orario.png" width="19%" alt="Orario della settimana">
+  <img src="immagini/telefono-sessione.png" width="19%" alt="Esami: la mia sessione">
+  <img src="immagini/telefono-dettaglio-corso.png" width="19%" alt="Dettaglio di un corso">
+</p>
+
+<p>
+  <img src="immagini/desktop-oggi.png" width="49%" alt="Desktop: Oggi">
+  <img src="immagini/desktop-piano.png" width="49%" alt="Desktop: Piano">
+</p>
