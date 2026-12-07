@@ -9,6 +9,10 @@ Qui ci sono solo i file per installare UniBro e quelli che l'app legge per aggio
 
 Le immagini usano dati inventati.
 
+<p align="center">
+  <img src="immagini/presentazione.gif" width="320" alt="Video: giro dell'app tra Oggi, Orario, Piano ed Esami">
+</p>
+
 <p>
   <img src="immagini/telefono-oggi.png" width="19%" alt="Oggi: lezione in corso, media, CFU e prossimo esame">
   <img src="immagini/telefono-piano.png" width="19%" alt="Piano: corona d'alloro con gli esami sostenuti e lista esami">
