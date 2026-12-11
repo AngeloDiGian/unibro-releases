@@ -4,7 +4,7 @@ Qui ci sono solo i file per installare UniBro e quelli che l'app legge per aggio
 
 - **Android**: scarica l'APK dall'ultima release e aprilo sul telefono. Gli aggiornamenti successivi si fanno dall'app: Altro → Aggiornamenti. L'APK può essere più vecchio della versione attuale: al primo avvio l'app si aggiorna da sola.
 - **Windows**: scarica `UniBro-<versione>-setup.exe` dalla release [desktop](../../releases/tag/desktop) e avvialo. Gli aggiornamenti si fanno dall'app: Altro → App desktop.
-- **Browser**: [unibro-9mb.pages.dev](https://unibro-9mb.pages.dev), senza installare niente. I dati restano in quel browser: se ne cancelli i dati del sito li perdi, quindi usa un account per il sync o fai un backup ogni tanto.
+- **Browser**: [unibro-app.pages.dev](https://unibro-app.pages.dev), senza installare niente. I dati restano in quel browser: se ne cancelli i dati del sito li perdi, quindi usa un account per il sync o fai un backup ogni tanto.
 
 ## Com'è (versione 1.0)
 
