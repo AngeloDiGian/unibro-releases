@@ -6,7 +6,7 @@ Qui ci sono solo i file per installare UniBro e quelli che l'app legge per aggio
 - **Windows**: scarica `UniBro-<versione>-setup.exe` dalla release [desktop](../../releases/tag/desktop) e avvialo. Gli aggiornamenti si fanno dall'app: Altro → App desktop.
 - **Browser**: [unibro-app.pages.dev](https://unibro-app.pages.dev), senza installare niente. I dati restano in quel browser: se ne cancelli i dati del sito li perdi, quindi usa un account per il sync o fai un backup ogni tanto.
 
-## Com'è (versione 1.0)
+## Com'è (versione 1.1)
 
 Le immagini usano dati inventati.
 
