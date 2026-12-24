@@ -6,17 +6,17 @@ Qui ci sono solo i file per installare UniBro e quelli che l'app legge per aggio
 - **Windows**: scarica `UniBro-<versione>-setup.exe` dalla release [desktop](../../releases/tag/desktop) e avvialo. Gli aggiornamenti si fanno dall'app: Profilo → Aggiornamenti.
 - **Browser**: [unibro-app.pages.dev](https://unibro-app.pages.dev), senza installare niente. I dati restano in quel browser: se ne cancelli i dati del sito li perdi, quindi usa un account per il sync o fai un backup ogni tanto.
 
-## Come si usa
-
-[Video tutorial](immagini/tutorial.mp4) (2 minuti): primo avvio, orario, esami, voti, studio, aspetto, computer e backup.
-
-## Com'è (versione 1.7)
-
-Le immagini usano dati inventati.
+## Il video
 
 <p align="center">
-  <img src="immagini/presentazione.gif" width="320" alt="Video: giro dell'app tra Oggi, Orario, Esami, Piano e Studio">
+  <a href="immagini/presentazione.mp4"><img src="immagini/presentazione.gif" width="640" alt="Estratto del video: Oggi, la sessione d'esami e i temi"></a>
 </p>
+
+[Guarda la presentazione completa](immagini/presentazione.mp4) (un minuto e mezzo, con l'audio): primo avvio, orario, esami, voti, studio, aspetto e widget.
+
+## Com'è (versione 1.8)
+
+Le immagini usano dati inventati.
 
 <p>
   <img src="immagini/telefono-oggi.png" width="19%" alt="Oggi: media, CFU, lezioni e cose da fare">
@@ -27,6 +27,19 @@ Le immagini usano dati inventati.
 </p>
 
 <p>
+  <img src="immagini/telefono-catalogo.png" width="19%" alt="Primo avvio: orario ed esami dal catalogo">
+  <img src="immagini/telefono-proponi.png" width="19%" alt="Proponi le date: quali esami dare e quando">
+  <img src="immagini/telefono-laurea.png" width="19%" alt="Voto di laurea: che media serve">
+  <img src="immagini/telefono-tema-mezzanotte.png" width="19%" alt="Tema Mezzanotte">
+  <img src="immagini/telefono-tema-carta.png" width="19%" alt="Tema Carta">
+</p>
+
+<p>
   <img src="immagini/desktop-oggi.png" width="49%" alt="Computer: Oggi">
-  <img src="immagini/desktop-studio.png" width="49%" alt="Computer: Studio">
+  <img src="immagini/desktop-sessione.png" width="49%" alt="Computer: Esami">
+</p>
+
+<p>
+  <img src="immagini/desktop-proponi.png" width="49%" alt="Computer: Proponi le date">
+  <img src="immagini/desktop-tema-mezzanotte-vetro.png" width="49%" alt="Computer: tema Mezzanotte con Vetro">
 </p>
