@@ -1,0 +1,169 @@
+{
+ "app": "unibro",
+ "tipo": "catalogo",
+ "versione": 2,
+ "aggiornato": "2026-12-24T00:06:44.606Z",
+ "atenei": [
+  {
+   "sigla": "uniroma1",
+   "ateneo": "Università degli studi di Roma La Sapienza",
+   "indice": "uniroma1/indice.json",
+   "corsiDiLaurea": 257,
+   "pacchetti": 1230
+  },
+  {
+   "sigla": "unipi",
+   "ateneo": "Università di Pisa",
+   "indice": "unipi/indice.json",
+   "corsiDiLaurea": 149,
+   "pacchetti": 664
+  },
+  {
+   "sigla": "unibo",
+   "ateneo": "Università degli studi di Bologna",
+   "indice": "unibo/indice.json",
+   "corsiDiLaurea": 262,
+   "pacchetti": 1490
+  },
+  {
+   "sigla": "uniroma2",
+   "ateneo": "Università degli studi di Roma Tor Vergata",
+   "indice": "uniroma2/indice.json",
+   "corsiDiLaurea": 46,
+   "pacchetti": 260
+  },
+  {
+   "sigla": "uniroma3",
+   "ateneo": "Università degli studi Roma Tre",
+   "indice": "uniroma3/indice.json",
+   "corsiDiLaurea": 86,
+   "pacchetti": 425
+  },
+  {
+   "sigla": "unipd",
+   "ateneo": "Università degli studi di Padova",
+   "indice": "unipd/indice.json",
+   "corsiDiLaurea": 243,
+   "pacchetti": 920
+  },
+  {
+   "sigla": "unimi",
+   "ateneo": "Università degli studi di Milano",
+   "indice": "unimi/indice.json",
+   "corsiDiLaurea": 239,
+   "pacchetti": 704
+  },
+  {
+   "sigla": "unimib",
+   "ateneo": "Università degli studi di Milano-Bicocca",
+   "indice": "unimib/indice.json",
+   "corsiDiLaurea": 93,
+   "pacchetti": 298
+  },
+  {
+   "sigla": "unimore",
+   "ateneo": "Università degli studi di Modena e Reggio Emilia",
+   "indice": "unimore/indice.json",
+   "corsiDiLaurea": 82,
+   "pacchetti": 286
+  },
+  {
+   "sigla": "unige",
+   "ateneo": "Università degli studi di Genova",
+   "indice": "unige/indice.json",
+   "corsiDiLaurea": 214,
+   "pacchetti": 534
+  },
+  {
+   "sigla": "unina",
+   "ateneo": "Università degli studi di Napoli Federico II",
+   "indice": "unina/indice.json",
+   "corsiDiLaurea": 112,
+   "pacchetti": 472
+  },
+  {
+   "sigla": "uniba",
+   "ateneo": "Università degli studi di Bari",
+   "indice": "uniba/indice.json",
+   "corsiDiLaurea": 11,
+   "pacchetti": 42
+  },
+  {
+   "sigla": "unich",
+   "ateneo": "Università degli studi Gabriele D'Annunzio di Chieti e Pescara",
+   "indice": "unich/indice.json",
+   "corsiDiLaurea": 66,
+   "pacchetti": 234
+  },
+  {
+   "sigla": "unipg",
+   "ateneo": "Università degli studi di Perugia",
+   "indice": "unipg/indice.json",
+   "corsiDiLaurea": 73,
+   "pacchetti": 289
+  },
+  {
+   "sigla": "univaq",
+   "ateneo": "Università degli studi di L'Aquila",
+   "indice": "univaq/indice.json",
+   "corsiDiLaurea": 73,
+   "pacchetti": 374
+  },
+  {
+   "sigla": "unito",
+   "ateneo": "Università degli studi di Torino",
+   "indice": "unito/indice.json",
+   "corsiDiLaurea": 189,
+   "pacchetti": 828
+  },
+  {
+   "sigla": "units",
+   "ateneo": "Università degli studi di Trieste",
+   "indice": "units/indice.json",
+   "corsiDiLaurea": 82,
+   "pacchetti": 327
+  },
+  {
+   "sigla": "unica",
+   "ateneo": "Università degli studi di Cagliari",
+   "indice": "unica/indice.json",
+   "corsiDiLaurea": 136,
+   "pacchetti": 444
+  },
+  {
+   "sigla": "unifi",
+   "ateneo": "Università degli studi di Firenze",
+   "indice": "unifi/indice.json",
+   "corsiDiLaurea": 208,
+   "pacchetti": 752
+  },
+  {
+   "sigla": "unipr",
+   "ateneo": "Università degli studi di Parma",
+   "indice": "unipr/indice.json",
+   "corsiDiLaurea": 123,
+   "pacchetti": 425
+  },
+  {
+   "sigla": "unife",
+   "ateneo": "Università degli studi di Ferrara",
+   "indice": "unife/indice.json",
+   "corsiDiLaurea": 90,
+   "pacchetti": 280
+  },
+  {
+   "sigla": "univpm",
+   "ateneo": "Università Politecnica delle Marche",
+   "indice": "univpm/indice.json",
+   "corsiDiLaurea": 85,
+   "pacchetti": 237
+  },
+  {
+   "sigla": "unitn",
+   "ateneo": "Università degli studi di Trento",
+   "indice": "unitn/indice.json",
+   "corsiDiLaurea": 86,
+   "pacchetti": 323
+  }
+ ]
+}
